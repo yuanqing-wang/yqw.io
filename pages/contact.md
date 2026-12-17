@@ -10,21 +10,21 @@ redirect_from:
  he/him/his <br><br>
 
 Assistant Professor<br>
-Department of Pharmacology<br>
-Temerty Faculty of Medicine<br>
-One King's College Circle<br>
+Department of [Pharmacology](https://pharmtox.utoronto.ca)<br>
+Temerty [Faculty of Medicine](https://temertymedicine.utoronto.ca)<br>
+[One](https://maps.app.goo.gl/31L5v9ptYwJdtVMZ8) King's College Circle<br>
 Toronto, ON M5S 3K9<br>
 Canada <br><br>
 
 Member<br>
-Acceleration Consortium<br>
-700 University Ave, Ste. 1001
+[Acceleration Consortium](https://acceleration.utoronto.ca)<br>
+[700](https://maps.app.goo.gl/pSNngMZDBU84eDCw6) University Ave, Ste. 1001<br>
 Toronto, M5G 0A1<br>
 Canada <br><br>
 
 Consultant<br>
-Achira, Inc.<br>
-632 Broadway, Ste. 801<br>
+[Achira](https://achira.ai), Inc.<br>
+[632](https://maps.app.goo.gl/bfYRRLQm77ZZJ1957) Broadway, Ste. 801<br>
 New York, N.Y. 
 
 
