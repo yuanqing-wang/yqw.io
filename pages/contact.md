@@ -25,7 +25,9 @@ Canada <br><br>
 Consultant<br>
 [Achira](https://achira.ai), Inc.<br>
 [632](https://maps.app.goo.gl/bfYRRLQm77ZZJ1957) Broadway, Ste. 801<br>
-New York, N.Y. 
+New York, N.Y.  <br><br>
+
+<a href="https://github.com/yuanqing-wang/"><img src ="https://edent.github.io/SuperTinyIcons/images/png/github.png" height=30></a><a href="https://scholar.google.com/citations?user=Njp5EY4AAAAJ&hl=en"><img src="https://edent.github.io/SuperTinyIcons/images/svg/google_scholar.svg" height=30></a><a href="https://twitter.com/yuanqingwang"><img src="https://edent.github.io/SuperTinyIcons/images/svg/twitter.svg" height=30></a><a href="https://www.linkedin.com/in/yuanqing-wang/"><img src="https://edent.github.io/SuperTinyIcons/images/svg/linkedin.svg" height=30></a><a href="https://calendar.app.google/H8SzmkyMgwqSzQTU7"><img src="https://edent.github.io/SuperTinyIcons/images/svg/zoom.svg" height=30></a>
 
 
 
