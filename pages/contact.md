@@ -4,8 +4,10 @@ redirect_from:
   - /pages/contact.html
 ---
 
-Yuanqing Wang, M.F.A., M.B.A., Ph.D.<br>
-[yqw@yqw.io](mailto:yqw@yqw.io)<br><br>
+**Yuanqing Wang** <br>
+ 王源清  <br> 
+ M.B.A., [M.F.A.](https://osf.io/nq4sx/), [Ph.D.](https://www.proquest.com/openview/ceccb571835c982d77a89ec92cc116fb/1?pq-origsite=gscholar&cbl=18750&diss=y) <br> 
+ he/him/his <br><br>
 
 Assistant Professor<br>
 Department of Pharmacology<br>
