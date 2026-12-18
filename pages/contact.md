@@ -19,7 +19,7 @@ Canada <br><br>
 Member<br>
 [Acceleration Consortium](https://acceleration.utoronto.ca)<br>
 [700](https://maps.app.goo.gl/pSNngMZDBU84eDCw6) University Ave, Ste. 1001<br>
-Toronto, M5G 0A1<br>
+Toronto, ON M5G 0A1<br>
 Canada <br><br>
 
 Consultant<br>
